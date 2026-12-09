@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Weather Today</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <form id="login-form">
+        <h1 class="title">Login</h1>
+        <div class="form-group">
+            <label for="login-username">User name</label>
+            <input type="text" id="login-username" name="username" class="form-input" autocomplete="username">
+            <div id="user-error" class="error" role="alert"></div>
+        </div>
+
+        <div class="form-group">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" name="password" class="form-input"
+                autocomplete="current-password">
+            <div id="pass-error" class="error" role="alert"></div>
+        </div>
+
+        <div class="form-group">
+            <button type="submit" class="send-button">Login</button>
+        </div>
+
+        <div id="success-msg" class="success" role="status"></div>
+    </form>
+    <p class="auth-link">No account yet? <a href="signup.html">Sign up</a></p>
+
+    <footer>
+        <p>Weather Today © 2026</p>
+    </footer>
+</body>
+
+</html>
